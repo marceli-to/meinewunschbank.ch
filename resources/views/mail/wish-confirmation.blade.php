@@ -3,12 +3,12 @@
 
 Guten Tag {{ $name }}
 
-Wir haben Ihren Herzenswunsch erhalten und melden uns bei Ihnen.
+Herzlichen Dank für Ihren Herzenswunsch und Ihre Teilnahme an unserer Jubiläumsaktion. Wir freuen uns, dass Sie Ihren Wunsch mit uns geteilt haben.
+
+Jeder eingereichte Herzenswunsch wird sorgfältig geprüft. Sollte Ihr Herzenswunsch ausgewählt werden, melden wir uns persönlich bei Ihnen.
 
 **Ihr Wunsch:**<br>
 {!! nl2br(e($wish)) !!}
-
-Vielleicht möchten Sie, dass sich Ihre Freundinnen und Freunde auch etwas wünschen können? Dann teilen Sie Ihr Bild doch auf Social Media!
 
 Freundliche Grüsse<br>
 Raiffeisenbank Weissenstein

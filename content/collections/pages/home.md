@@ -31,7 +31,9 @@ blocks:
     pages:
       - 6873a7d8-ea8b-4be3-aabf-f633e3cf6adb
       - ccc6ab59-7d77-4a79-bea1-a0b443dd5447
-      - 9920400c-d1a4-418a-a2be-d0442efb7cff
+      - 590dac5c-7b51-4942-a232-fafb80c39baa
+      - 5c56fd49-9dfb-4536-a2db-ad3313d62b3a
+      - 8bb1bedd-9ff4-4406-acc3-6e7a14ddf2c2
   -
     id: uKuMgt-lhIHBp7kK2t8k6
     title: 'Wir lassen Herzenswünsche wahr werden'
@@ -41,7 +43,7 @@ blocks:
         content:
           -
             type: text
-            text: 'Im Jubiläumsjahr erfüllen wir jeden Monat Herzenswünsche. Nehmen Sie auf einer Wunschbank vor einer unserer Filialen in Solothurn, Langendorf oder Grenchen Platz, machen Sie ein Foto und reichen Sie dieses zusammen mit Ihrem Herzenswunsch auf unserer Jubiläumswebsite ein. Vielleicht geht Ihr Wunsch schon bald in Erfüllung.'
+            text: 'Im Jubiläumsjahr erfüllen wir jeden Monat Herzenswünsche. Nehmen Sie auf einer Wunschbank vor einer unserer Geschäftsstellen in Flumenthal, Grenchen, Langendorf, Selzach oder Solothurn Platz, machen Sie ein Foto und reichen Sie dieses zusammen mit Ihrem Herzenswunsch auf unserer Jubiläumswebsite ein. Vielleicht geht Ihr Wunsch schon bald in Erfüllung.'
     image: dummy/dummy-testimonial-2.jpg
     button_label: 'Jetzt mitmachen'
     button_link: 'entry::6873a7d8-ea8b-4be3-aabf-f633e3cf6adb'
@@ -50,7 +52,7 @@ blocks:
   -
     id: 2b8f6a13-9c4e-4d75-8e30-6f1a9b2c7d54
     type: page_teasers
-    enabled: true
+    enabled: false
     title: Rückblicke
     pages:
       - ccc6ab59-7d77-4a79-bea1-a0b443dd5447
@@ -62,7 +64,7 @@ blocks:
     enabled: true
     subtitle: 'Unsere Geschichte:'
     title: 'Meilensteine aus 125 Jahren'
-    text: 'Die Geschichte der Raiffeisenbank Weissenstein ist geprägt von regionaler Verwurzelung, genossenschaftlichem Engagement und kontinuierlicher Weiterentwicklung. Über mehr als ein Jahrhundert hinweg ist aus mehreren lokalen Raiffeisenbanken eine starke Bank für die Region entstanden – geprägt von engagierten Mitarbeitenden, getragen von ihren Genossenschafterinnen und Genossenschaftern und dem Vertrauen ihrer Kundinnen und Kunden.'
+    text: 'Die Geschichte der Raiffeisenbank Weissenstein ist geprägt von regionaler Verwurzelung, genossenschaftlichem Engagement und kontinuierlicher Weiterentwicklung. Über mehr als ein Jahrhundert hinweg ist aus mehreren lokalen Raiffeisenbanken eine starke Bank für die Region entstanden. Engagierte Mitarbeitende, die Unterstützung ihrer Genossenschafterinnen und Genossenschafter und das Vertrauen ihrer Kundinnen und Kunden haben diese Entwicklung ermöglicht.'
     slides:
       -
         id: mLs1Tn-row-1
@@ -394,6 +396,21 @@ blocks:
     merger_tree: true
     merger_tree_title: 'Seit 1902 in der Region verwurzelt'
     merger_tree_text: 'Die heutige Raiffeisenbank Weissenstein ist aus zahlreichen lokalen Raiffeisenbanken entstanden. Ihre Geschichte beginnt im Jahr 1902. Über Generationen wuchsen die einzelnen Banken mit ihren Gemeinden, bevor sie sich Schritt für Schritt zur heutigen Raiffeisenbank Weissenstein zusammenschlossen.'
+  -
+    id: jTg7Zs-Cx3pLm8Qa1Vb4N
+    type: call_to_action
+    enabled: true
+    title: 'Jubiläums-Termingeld-Aktion'
+    editor:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.'
+    image: seiten/jubilaeumszins.jpg
+    button_label: 'mehr erfahren'
+    button_link: 'entry::8bb1bedd-9ff4-4406-acc3-6e7a14ddf2c2'
   -
     id: tSt1Ml-Rv8kQw3Nd7Za2X
     type: testimonials

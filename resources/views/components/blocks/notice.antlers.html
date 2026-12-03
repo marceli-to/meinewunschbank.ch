@@ -1,0 +1,29 @@
+{{ partial:components/layout/section spacing="tight" }}
+
+	{{ partial:components/layout/container compact="true" }}
+
+		<div class="reveal border border-sand bg-linen-faint p-24 md:p-36 lg:p-48">
+
+			{{ if title }}
+				{{ partial:components/headings/h2 class="font-bold text-[22px] md:text-[28px] lg:text-[34px] leading-[1.2] mb-8 md:mb-12" }}
+					{{ title }}
+				{{ /partial:components/headings/h2 }}
+			{{ /if }}
+
+			{{ if editor }}
+				<article class="max-w-[50rem] text-[16px] md:text-[20px] lg:text-[24px]">
+					{{ editor }}
+				</article>
+			{{ /if }}
+
+			{{ if button_label && button_link }}
+				{{ partial:components/button :href="button_link" class="mt-16 lg:mt-24" }}
+					{{ button_label }}
+				{{ /partial:components/button }}
+			{{ /if }}
+
+		</div>
+
+	{{ /partial:components/layout/container }}
+
+{{ /partial:components/layout/section }}

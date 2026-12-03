@@ -1,0 +1,49 @@
+title: 'Text und Bild'
+fields:
+  -
+    handle: title
+    field:
+      type: text
+      display: Titel
+  - import: editor
+  -
+    handle: facts
+    field:
+      type: grid
+      display: Eckdaten
+      instructions: 'Z. B. Datum, Zeit und Ort eines Anlasses.'
+      mode: table
+      add_row: 'Zeile hinzufügen'
+      fields:
+        -
+          handle: label
+          field:
+            type: text
+            display: Bezeichnung
+        -
+          handle: value
+          field:
+            type: text
+            display: Wert
+  -
+    handle: note
+    field:
+      type: textarea
+      display: Hinweis
+      instructions: 'Kleiner gesetzt, unter den Eckdaten.'
+  -
+    handle: image
+    field:
+      type: assets
+      display: Bild
+      instructions: 'Wird neben dem Text ausgegeben, im Format 3:2 beschnitten.'
+      container: assets
+      max_files: 1
+      mode: list
+  -
+    handle: image_left
+    field:
+      type: toggle
+      display: 'Bild links'
+      instructions: 'Standardmässig steht das Bild rechts.'
+  - import: button

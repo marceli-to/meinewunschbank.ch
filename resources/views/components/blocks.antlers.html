@@ -2,6 +2,22 @@
   {{ partial:components/blocks/intro }}
 {{ /if }}
 
+{{ if type == 'page_intro' }}
+  {{ partial:components/blocks/page-intro }}
+{{ /if }}
+
+{{ if type == 'text_media' }}
+  {{ partial:components/blocks/text-media }}
+{{ /if }}
+
+{{ if type == 'images' }}
+  {{ partial:components/blocks/images }}
+{{ /if }}
+
+{{ if type == 'notice' }}
+  {{ partial:components/blocks/notice }}
+{{ /if }}
+
 {{ if type == 'page_teasers' }}
   {{ partial:components/blocks/page-teasers }}
 {{ /if }}

@@ -319,7 +319,7 @@ async function submit() {
 				<FormCheckbox id="accepts_publication" v-model="form.accepts_publication" :error="errors.accepts_publication">
 					Ich bin damit einverstanden, dass im Falle einer Wunscherfüllung mein Vor- und Nachname,
 					mein Foto sowie Informationen zu meinem Herzenswunsch veröffentlicht werden
-					(Website, Social Media).
+					(Website, Social Media und Printmedien).
 				</FormCheckbox>
 			</fieldset>
 

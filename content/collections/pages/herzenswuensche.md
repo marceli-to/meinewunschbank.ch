@@ -2,7 +2,6 @@
 id: 6873a7d8-ea8b-4be3-aabf-f633e3cf6adb
 blueprint: page
 title: Herzenswünsche
-teaser_text: 'ganzes Jahr'
 teaser_image: dummy/dummy-pageteaser-1.jpg
 blocks:
   -
@@ -17,8 +16,6 @@ blocks:
           -
             type: text
             text: 'Seit 125 Jahren dürfen wir Menschen, Familien, Unternehmen und Vereine in unserer Region begleiten. Dieses Vertrauen bedeutet uns viel. Deshalb erfüllen wir im Jubiläumsjahr jeden Monat Herzenswünsche. Ob für sich selbst, für einen lieben Menschen oder für einen Verein/eine Organisation: Verraten Sie uns Ihren Wunsch. Vielleicht wird er schon bald Wirklichkeit.'
-    button_label: 'Erfüllte Wünsche entdecken'
-    button_link: 'entry::6873a7d8-ea8b-4be3-aabf-f633e3cf6adb'
   -
     id: hBn2Wq-Lp5vDx8Zt3Nm4K
     type: wish_banner
@@ -35,7 +32,7 @@ blocks:
         id: hSt3Mk-row-1
         icon: selfie-bench
         title: 'Fotografieren Sie sich auf der Wunschbank'
-        text: "Unsere Wunschbänke finden Sie vor unseren Filialen in Solothurn, Langendorf oder Grenchen. Nehmen Sie Platz und machen Sie ein Foto von sich auf der Wunschbank.\nWir veröffentlichen Ihr Foto nicht. Wir möchten einfach sicher sein, dass Sie eine unserer Wunschbänke gefunden haben."
+        text: 'Unsere Wunschbänke finden Sie vor unseren Geschäftsstellen in Flumenthal, Grenchen, Langendorf, Selzach und Solothurn. Nehmen Sie Platz und machen Sie ein Foto von sich auf der Wunschbank. Wir veröffentlichen Ihr Foto nicht.'
       -
         id: hSt3Mk-row-2
         icon: mobile-app
@@ -51,7 +48,7 @@ blocks:
     type: wish_criteria
     enabled: true
     title: 'Welche Herzenswünsche suchen wir?'
-    lead: 'Wir suchen Wünsche, die Freude bereiten, Menschen unterstützen oder Gemeinschaft fördern. Entscheidend ist die Geschichte dahinter. Manchmal braucht es nicht viel, um Grosses zu bewirken. Im Jubiläumsjahr erfüllen wir Herzenswünsche im Gesamtwert von 15''000 Franken.'
+    lead: 'Wir suchen Wünsche, die Freude bereiten, Menschen unterstützen oder Gemeinschaft fördern. Entscheidend ist die Geschichte dahinter. Manchmal braucht es nicht viel, um Grosses zu bewirken.'
     editor:
       -
         type: heading
@@ -90,7 +87,7 @@ blocks:
                 content:
                   -
                     type: text
-                    text: 'Ein Wellnesstag als Dankeschön für eine Vereinspräsidentin, die sich seit Jahren mit Herzblut engagiert.'
+                    text: 'Ein Wellnesstag als Dankeschön für eine Vereinspräsidentin, die sich seit Jahren mit viel Herzblut engagiert.'
           -
             type: listItem
             content:
@@ -126,20 +123,7 @@ blocks:
     type: wish_grid
     enabled: true
     title: 'Herzenswünsche, die wir erfüllen'
-    lead: 'Vielen Dank für die vielen Herzenswünsche, die uns erreicht haben. Hier stellen wir die Wünsche vor, die wir im Jubiläumsjahr erfüllen dürfen, und erzählen ihre Geschichten.'
-    groups:
-      -
-        id: hGr6We-group-1
-        label: 'Januar 2027'
-        pages:
-          - cef8520f-307d-4361-a4e1-4d7dc81e0277
-          - ad2644e9-cddb-4a36-8e2a-cb774855efbb
-      -
-        id: hGr6We-group-2
-        label: 'Februar 2027'
-        pages:
-          - 20192b8e-1eca-4d30-a6f5-3bd38afb3a05
-          - 379d41c7-61f4-430c-bef3-6b950ab169a3
+    lead: 'Die Vorfreude steigt: Schon bald stellen wir hier die ersten Herzenswünsche vor, die wir im Jubiläumsjahr erfüllen dürfen.'
 noindex: false
 updated_by: 448047dc-96bb-4513-80da-27938e2d8dac
 updated_at: 1789390203

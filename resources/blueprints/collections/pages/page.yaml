@@ -29,6 +29,30 @@ tabs:
                       icon: hero-image-above-text
                       fields:
                         - import: intro
+                    page_intro:
+                      display: 'Seiten-Intro'
+                      instructions: 'Hauptüberschrift, Lead und Text in zwei Spalten'
+                      icon: fieldtype-textarea
+                      fields:
+                        - import: page_intro
+                    text_media:
+                      display: 'Text und Bild'
+                      instructions: 'Text mit Eckdaten (z. B. Datum, Zeit, Ort) und Bild'
+                      icon: layout-two-columns
+                      fields:
+                        - import: text_media
+                    images:
+                      display: Bilder
+                      instructions: 'Ein oder zwei Bilder mit Legende'
+                      icon: insert-image
+                      fields:
+                        - import: images
+                    notice:
+                      display: Hinweis
+                      instructions: 'Ein umrandeter Kasten mit Titel, Text und Button'
+                      icon: info-square
+                      fields:
+                        - import: notice
                     page_teasers:
                       display: 'Seiten-Teaser'
                       instructions: 'Ein Abschnitt mit manuell gewählten Seiten-Teasern'

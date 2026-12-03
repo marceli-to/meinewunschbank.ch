@@ -1,0 +1,28 @@
+{{ partial:components/layout/section spacing="loose" }}
+
+	{{ partial:components/layout/container compact="true" }}
+
+		{{ if title }}
+			{{ partial:components/headings/h1 class="reveal md:text-center font-bold text-[32px] md:text-[48px] lg:text-[64px] leading-[1.1]" }}
+				{{ title | trim | nl2br }}
+			{{ /partial:components/headings/h1 }}
+		{{ /if }}
+
+		{{ if lead || editor }}
+			<div class="reveal-group grid md:grid-cols-2 gap-y-24 md:gap-x-24 lg:gap-x-36 mt-20 md:mt-32 lg:mt-40 pb-20 md:pb-24 lg:pb-28 border-b border-b-sand">
+				{{ if lead }}
+					<div class="font-bold text-[18px] md:text-[22px] lg:text-[26px]">
+						{{ lead | trim | nl2br }}
+					</div>
+				{{ /if }}
+				{{ if editor }}
+					<article class="text-[16px] md:text-[20px] lg:text-[24px]">
+						{{ editor }}
+					</article>
+				{{ /if }}
+			</div>
+		{{ /if }}
+
+	{{ /partial:components/layout/container }}
+
+{{ /partial:components/layout/section }}

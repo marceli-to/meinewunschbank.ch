@@ -5,6 +5,18 @@ Running notes on where the site stands. Newest first; how things work lives in
 
 ## Done
 
+- **2026-12-03 — Client texts V2 (`RBW_Texte_Website_V2.docx`).** New pages
+  Businessdialog, Spielplatz, Genossenschaftsfest (Brunch and Konzert as
+  sections, per the doc's comment) and Jubiläumszins, built from four new
+  blocks: `page_intro`, `text_media` (with Datum/Zeit/Ort facts), `images`,
+  `notice`. Navigation follows the doc's sitemap; Wunschglacé, Jubiläumsbrunch
+  and Jubiläumskonzert are unpublished drafts. Home: five Geschäftsstellen in the
+  CTA, Termingeld teaser, «Rückblicke» hidden (client's wish), history lead from
+  the doc. Herzenswünsche: struck sentences removed, January grid text, dummy
+  wish tiles taken out. Full Teilnahmebedingungen, «Printmedien» in the consent,
+  confirmation mail text, real social links, raiffeisen.ch in the footer. The
+  client wants the lorem ipsum visible online so the owners deliver.
+
 - **2026-11-20 — Timeline from the final doc.** The client had sent the wrong
   doc. The 17 milestones now follow `RBW_Geschichte_Website_19112026_final.docx`;
   the photos it adds were taken from the doc itself (some are small, e.g. the
@@ -32,6 +44,16 @@ Running notes on where the site stands. Newest first; how things work lives in
 
 ### Waiting on the client
 
+- **Texts still lorem ipsum** (client said 14.12.): Jubiläums-Termingeld-Aktion
+  (home teaser and page), Jubiläumsbrunch, Jubiläumskonzert.
+- **Images**: Chantierwiese visualisation (add as second image in the `images`
+  block), a better Sylvia Stocker photo, Wunschbank photos (home CTA and
+  Herzenswünsche teaser are still dummies), real testimonials.
+- **Check with client**: Brunch at «18.00 Uhr» (said to be am Vormittag);
+  Businessdialog registration for non-customers («über diese Website»).
+- **February**: switch the wish grid lead to the «ab Februar» text and add the
+  first fulfilled wishes.
+
 - **Timeline images**: 2023 drone shot of Langendorf (from José), a static
   «meine Wunschbank» logo for 2027, and larger originals for the small doc
   images (1900, 1907, 1986, 2000 Museumspass, 2008).
@@ -44,6 +66,9 @@ Running notes on where the site stands. Newest first; how things work lives in
 - The timeline's button «Mehr erfahren» still links to raiffeisen.ch.
 
 ### Staging
+
+- Upload `public/assets/seiten/` (new on 2026-12-03), then
+  `php please stache:refresh`.
 
 - Upload `public/assets/geschichte/` (with `.meta/`, which holds the alt texts; new and renamed files and new
   alt texts on 2026-11-20), e.g.

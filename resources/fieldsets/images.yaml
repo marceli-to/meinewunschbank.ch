@@ -1,0 +1,25 @@
+title: Bilder
+fields:
+  -
+    handle: images
+    field:
+      type: grid
+      display: Bilder
+      instructions: 'Ein oder zwei Bilder. Zwei stehen ab Tablet nebeneinander.'
+      mode: stacked
+      max_rows: 2
+      add_row: 'Bild hinzufügen'
+      fields:
+        -
+          handle: image
+          field:
+            type: assets
+            display: Bild
+            container: assets
+            max_files: 1
+            mode: list
+        -
+          handle: caption
+          field:
+            type: text
+            display: Bildlegende

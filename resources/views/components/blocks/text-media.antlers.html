@@ -1,0 +1,58 @@
+{{ partial:components/layout/section spacing="snug" }}
+
+	{{ partial:components/layout/container compact="true" }}
+
+		<div class="reveal-group grid md:grid-cols-12 items-start gap-y-24 md:gap-x-36 lg:gap-x-52">
+
+			<div class="md:col-span-6 lg:col-span-5 {{ image_left ? 'md:order-2' : '' }}">
+
+				{{ if title }}
+					{{ partial:components/headings/h2 class="font-bold text-[28px] md:text-[36px] lg:text-[44px] leading-[1.2] mb-12 lg:mb-16" }}
+						{{ title }}
+					{{ /partial:components/headings/h2 }}
+				{{ /if }}
+
+				{{ if editor }}
+					<article class="text-[16px] md:text-[20px] lg:text-[24px]">
+						{{ editor }}
+					</article>
+				{{ /if }}
+
+				{{ if facts }}
+					<dl class="grid grid-cols-[auto_1fr] gap-x-16 md:gap-x-24 gap-y-4 md:gap-y-8 mt-20 md:mt-24 lg:mt-32 py-16 md:py-20 border-y border-sand text-[16px] md:text-[18px] lg:text-[20px]">
+						{{ facts }}
+							<dt class="font-bold">{{ label }}</dt>
+							<dd>{{ value }}</dd>
+						{{ /facts }}
+					</dl>
+				{{ /if }}
+
+				{{ if note }}
+					<p class="mt-16 md:mt-20 text-[14px] md:text-[16px] text-charcoal">
+						{{ note | trim | nl2br }}
+					</p>
+				{{ /if }}
+
+				{{ if button_label && button_link }}
+					{{ partial:components/button :href="button_link" class="mt-16 lg:mt-32" }}
+						{{ button_label }}
+					{{ /partial:components/button }}
+				{{ /if }}
+
+			</div>
+
+			{{ if image }}
+				<div class="md:col-span-6 lg:col-span-7 {{ image_left ? 'md:order-1' : '' }}">
+					{{ partial:components/media/image
+						:image="image"
+						:alt="image:alt"
+						class="aspect-[3/2] object-cover"
+						sizes="(min-width: 768px) 58vw, 90vw" }}
+				</div>
+			{{ /if }}
+
+		</div>
+
+	{{ /partial:components/layout/container }}
+
+{{ /partial:components/layout/section }}

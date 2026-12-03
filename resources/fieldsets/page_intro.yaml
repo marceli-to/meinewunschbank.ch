@@ -1,0 +1,15 @@
+title: 'Seiten-Intro'
+fields:
+  -
+    handle: title
+    field:
+      type: textarea
+      display: Titel
+      instructions: 'Die Hauptüberschrift der Seite. Zeilenumbrüche werden übernommen.'
+  -
+    handle: lead
+    field:
+      type: textarea
+      display: Lead
+      instructions: 'Fett gesetzt, in der linken Spalte.'
+  - import: editor

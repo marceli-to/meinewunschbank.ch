@@ -1,0 +1,9 @@
+title: Hinweis
+fields:
+  -
+    handle: title
+    field:
+      type: text
+      display: Titel
+  - import: editor
+  - import: button

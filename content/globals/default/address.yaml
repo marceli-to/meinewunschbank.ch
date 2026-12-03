@@ -47,3 +47,16 @@ address:
               target: _blank
               title: null
         text: weissenstein@raiffeisen.ch
+      -
+        type: hardBreak
+      -
+        type: text
+        marks:
+          -
+            type: link
+            attrs:
+              href: 'https://www.raiffeisen.ch/weissenstein/de.html'
+              rel: noopener
+              target: _blank
+              title: null
+        text: raiffeisen.ch

@@ -1,0 +1,21 @@
+{{ partial:components/layout/section spacing="snug" }}
+
+	{{ partial:components/layout/container compact="true" }}
+
+		<div class="reveal-group grid {{ (images | length) > 1 ? 'md:grid-cols-2' : '' }} gap-24 lg:gap-36">
+			{{ images }}
+				{{ if image }}
+					{{ partial:components/media/image
+						:image="image"
+						:alt="image:alt"
+						:caption="caption"
+						class="aspect-[3/2] object-cover"
+						captionClass="mt-8 md:mt-12 text-[14px] md:text-[16px] text-charcoal"
+						sizes="(min-width: 768px) 78rem, 100vw" }}
+				{{ /if }}
+			{{ /images }}
+		</div>
+
+	{{ /partial:components/layout/container }}
+
+{{ /partial:components/layout/section }}
