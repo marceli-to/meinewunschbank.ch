@@ -1,7 +1,7 @@
 <a 
   href="{{ url }}" 
   aria-label="{{ title }} – mehr erfahren"
-  class="group flex flex-col no-underline {{ class }}">
+  class="group flex flex-col h-full no-underline {{ class }}">
 
   {{ if teaser_image }}
     {{ partial:components/media/image
@@ -15,7 +15,7 @@
     {{ title }}
   {{ /partial:components/headings/h3 }}
 
-  <span class="flex flex-col gap-y-8 md:gap-y-12 text-[16px] lg:text-[18px]">
+  <span class="flex flex-1 flex-col gap-y-8 md:gap-y-12 text-[16px] lg:text-[18px]">
 
     {{ if teaser_text }}
       <span>
@@ -23,7 +23,7 @@
       </span>
     {{ /if }}
 
-    <span class="flex items-center gap-16 text-crimson">
+    <span class="flex items-center gap-16 mt-auto text-crimson">
       <span class="h-px flex-1 bg-crimson"></span>
       <span>mehr erfahren</span>
       {{ partial:components/icons/arrow-right-long class="w-50 h-auto shrink-0 opacity-0 -translate-x-8 transition duration-300 ease-out group-hover:opacity-100 group-hover:translate-x-0" }}
