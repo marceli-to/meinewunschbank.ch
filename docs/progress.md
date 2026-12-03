@@ -16,6 +16,10 @@ Running notes on where the site stands. Newest first; how things work lives in
   wish tiles taken out. Full Teilnahmebedingungen, «Printmedien» in the consent,
   confirmation mail text, real social links, raiffeisen.ch in the footer. The
   client wants the lorem ipsum visible online so the owners deliver.
+  Polish after review: the page intro's rule has equal space above and below,
+  `text_media` splits 6/6 on the intro's gutter, the intro title centres only
+  over two columns, and teaser cards line up their «mehr erfahren» (Swiper's
+  CSS was overriding the slides' `h-auto`, now `h-auto!`).
 
 - **2026-11-20 — Timeline from the final doc.** The client had sent the wrong
   doc. The 17 milestones now follow `RBW_Geschichte_Website_19112026_final.docx`;
