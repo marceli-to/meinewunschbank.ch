@@ -50,6 +50,7 @@
               <li>
                 <a
                   href="{{ url }}"
+                  {{ if is_external }}target="_blank" rel="noopener noreferrer"{{ /if }}
                   class="no-underline underline-offset-2 lg:underline-offset-4 decoration-1 hover:underline">
                   {{ title }}
                 </a>
