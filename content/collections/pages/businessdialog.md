@@ -25,12 +25,25 @@ blocks:
         content:
           -
             type: text
-            text: 'Mit Sylvia Stocker, Expertin für künstliche Intelligenz, Robotik und digitale Transformation, erwartet Sie ein spannendes Referat über die Chancen und Herausforderungen neuer Technologien. Erfahren Sie, wie KI und Robotik Wirtschaft und Arbeitswelt verändern und welche Potenziale sich daraus für Unternehmen ergeben.'
+            text: 'Mit '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: 'https://www.linkedin.com/in/sylviastocker/'
+                  rel: null
+                  target: null
+                  title: null
+            text: 'Sylvia Stocker'
+          -
+            type: text
+            text: ', Expertin für künstliche Intelligenz, Robotik und digitale Transformation, erwartet Sie ein spannendes Referat über die Chancen und Herausforderungen neuer Technologien. Erfahren Sie, wie KI und Robotik Wirtschaft und Arbeitswelt verändern und welche Potenziale sich daraus für Unternehmen ergeben.'
   -
     id: H1erwY2VdgjbSaQmZmae5
     type: text_media
     enabled: true
-    title: 'Roboter zum Anfassen'
     editor:
       -
         type: paragraph
