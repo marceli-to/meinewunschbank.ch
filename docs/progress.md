@@ -5,6 +5,19 @@ Running notes on where the site stands. Newest first; how things work lives in
 
 ## Done
 
+- **2026-12-08 — Checked against the V2 doc, agency feedback.** The site was
+  compared with `RBW_Texte_Website_V2.docx`: Sylvia Stocker links to her
+  LinkedIn, the footer's legal link is the doc's single «Rechtliches,
+  Datenschutz und Impressum» to Raiffeisen's disclaimer (new window), the
+  copyright reads «© 2027», and the invented «Roboter zum Anfassen» subheading
+  is gone. Agency feedback: the Wunschbank key visual (Solothurn old town) on
+  Herzenswünsche and in both homepage Herzenswünsche teasers, Roland Rüetschli
+  as the only testimonial (arrows hide with one slide), the new Businessdialog
+  note in a box at body size with less padding than the full-width notice box,
+  and the notice box text at full width. Images now honour an asset's focal
+  point (`focus` in `.meta`), which keeps the bench in the portrait key
+  visual's landscape crops. Staging is up to date, assets included.
+
 - **2026-12-03 — Client texts V2 (`RBW_Texte_Website_V2.docx`).** New pages
   Businessdialog, Spielplatz, Genossenschaftsfest (Brunch and Konzert as
   sections, per the doc's comment) and Jubiläumszins, built from four new
@@ -51,10 +64,10 @@ Running notes on where the site stands. Newest first; how things work lives in
 - **Texts still lorem ipsum** (client said 14.12.): Jubiläums-Termingeld-Aktion
   (home teaser and page), Jubiläumsbrunch, Jubiläumskonzert.
 - **Images**: Chantierwiese visualisation (add as second image in the `images`
-  block), a better Sylvia Stocker photo, Wunschbank photos (home CTA and
-  Herzenswünsche teaser are still dummies), real testimonials.
+  block), a better Sylvia Stocker photo.
 - **Check with client**: Brunch at «18.00 Uhr» (said to be am Vormittag);
-  Businessdialog registration for non-customers («über diese Website»).
+  the «Mitglied werden» link (the doc gives no URL; we use
+  raiffeisen.ch/weissenstein/de/mitgliedschaft.html).
 - **February**: switch the wish grid lead to the «ab Februar» text and add the
   first fulfilled wishes.
 
@@ -63,16 +76,17 @@ Running notes on where the site stands. Newest first; how things work lives in
   images (1900, 1907, 1986, 2000 Museumspass, 2008).
 - **Global notification address** for `MAIL_NOTIFY`.
 
-### Dummy content still on the homepage
+### Undecided
 
-- Testimonials (Marie Muster, Thomas Beispiel, Anna Vorlage) and their images.
-- The call-to-action image (`dummy/dummy-testimonial-2.jpg`).
+- The four dummy wish stories under `/herzenswuensche/…` are still published
+  and in the sitemap; so are our own Impressum and Datenschutz pages, though
+  the footer no longer links them.
+- The Chantierwiese caption «Die Chantierwiese heute» is ours, not the doc's.
 - The timeline's button «Mehr erfahren» still links to raiffeisen.ch.
+- The agency gets a note on what we designed without a design (page intro,
+  text with image and facts, notice box, images block).
 
 ### Staging
-
-- Upload `public/assets/seiten/` (new on 2026-12-03), then
-  `php please stache:refresh`.
 
 - Upload `public/assets/geschichte/` (with `.meta/`, which holds the alt texts; new and renamed files and new
   alt texts on 2026-11-20), e.g.
