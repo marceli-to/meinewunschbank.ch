@@ -28,9 +28,9 @@
 				{{ /if }}
 
 				{{ if note }}
-					<p class="mt-16 md:mt-20 text-[14px] md:text-[16px] text-charcoal">
-						{{ note | trim | nl2br }}
-					</p>
+					<div class="mt-20 md:mt-24 lg:mt-32 border border-sand bg-linen-faint p-24 md:p-32 lg:p-40 text-[16px] md:text-[20px] lg:text-[24px]">
+						<p>{{ note | trim | nl2br }}</p>
+					</div>
 				{{ /if }}
 
 				{{ if button_label && button_link }}

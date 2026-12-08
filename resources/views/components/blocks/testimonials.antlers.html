@@ -35,10 +35,12 @@
             {{ /testimonials }}
           {{ /partial:components/swiper/container }}
 
-          {{ partial:components/swiper/buttons
-             prevLabel="Vorheriges Testimonial"
-             nextLabel="Nächstes Testimonial"
-             class="max-lg:mt-24 lg:absolute lg:inset-x-0 lg:top-0 lg:z-50 lg:h-[calc(min(100cqw,var(--image))*2/3)] lg:pointer-events-none" }}
+          {{ if (testimonials | length) > 1 }}
+            {{ partial:components/swiper/buttons
+               prevLabel="Vorheriges Testimonial"
+               nextLabel="Nächstes Testimonial"
+               class="max-lg:mt-24 lg:absolute lg:inset-x-0 lg:top-0 lg:z-50 lg:h-[calc(min(100cqw,var(--image))*2/3)] lg:pointer-events-none" }}
+          {{ /if }}
 
         </div>
 

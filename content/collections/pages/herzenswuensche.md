@@ -2,7 +2,7 @@
 id: 6873a7d8-ea8b-4be3-aabf-f633e3cf6adb
 blueprint: page
 title: Herzenswünsche
-teaser_image: dummy/dummy-pageteaser-1.jpg
+teaser_image: seiten/wunschbank-altstadt-solothurn.jpg
 blocks:
   -
     id: hLd1Wn-Kt4mBc7Qx2Rv9E
@@ -21,7 +21,7 @@ blocks:
     type: wish_banner
     enabled: true
     title: 'Was ist Ihr Wunsch?'
-    image: dummy/dummy-4.jpg
+    image: seiten/wunschbank-altstadt-solothurn.jpg
   -
     id: hSt3Mk-Rv6nFy9Wa4Pd5L
     type: wish_steps

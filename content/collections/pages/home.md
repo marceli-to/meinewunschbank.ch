@@ -44,7 +44,7 @@ blocks:
           -
             type: text
             text: 'Im Jubiläumsjahr erfüllen wir jeden Monat Herzenswünsche. Nehmen Sie auf einer Wunschbank vor einer unserer Geschäftsstellen in Flumenthal, Grenchen, Langendorf, Selzach oder Solothurn Platz, machen Sie ein Foto und reichen Sie dieses zusammen mit Ihrem Herzenswunsch auf unserer Jubiläumswebsite ein. Vielleicht geht Ihr Wunsch schon bald in Erfüllung.'
-    image: dummy/dummy-testimonial-2.jpg
+    image: seiten/wunschbank-altstadt-solothurn.jpg
     button_label: 'Jetzt mitmachen'
     button_link: 'entry::6873a7d8-ea8b-4be3-aabf-f633e3cf6adb'
     type: call_to_action
@@ -418,22 +418,10 @@ blocks:
     testimonials:
       -
         id: tSt1Ml-row-1
-        image: dummy/dummy-testimonial-1.jpg
-        quote: 'Die Bank kennt unsere Region und die Menschen, die hier leben. Wenn ich eine Frage habe, sitzt mir jemand gegenüber, der den Ort kennt – das ist heute nicht mehr selbstverständlich.'
-        name: 'Marie Muster'
-        role: 'Geschäftsführerin, Muster AG'
-      -
-        id: tSt1Ml-row-2
-        image: dummy/dummy-testimonial-2.jpg
-        quote: 'Als wir unseren Betrieb übernommen haben, hat uns die Raiffeisenbank Weissenstein von Anfang an begleitet. Man hat uns zugehört, statt uns ein fertiges Produkt hinzulegen.'
-        name: 'Thomas Beispiel'
-        role: 'Landwirt, Langendorf'
-      -
-        id: tSt1Ml-row-3
-        image: dummy/dummy-testimonial-3.jpg
-        quote: 'Was mir bleibt, sind die kleinen Momente: der Kaffee am Schalter, das kurze Gespräch auf dem Markt. Eine Bank, die Teil des Dorfs ist und nicht nur eine Adresse.'
-        name: 'Anna Vorlage'
-        role: 'Genossenschafterin, Solothurn'
+        image: seiten/testimonial-roland-rueetschli.jpg
+        quote: 'Die Raiffeisenbank Weissenstein ist meine Wunschbank, weil ich bei Vermögensfragen auf Menschen zählen kann, die ich seit Jahren kenne. Und sie mich.'
+        name: 'Roland Rüetschli'
+        role: Feldbrunnen
   -
     id: 90f4b224-1722-4b97-a93b-8acb1fc91fcd
     type: editor

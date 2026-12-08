@@ -30,7 +30,7 @@ fields:
     field:
       type: textarea
       display: Hinweis
-      instructions: 'Kleiner gesetzt, unter den Eckdaten.'
+      instructions: 'Erscheint in einem Kästchen unter den Eckdaten.'
   -
     handle: image
     field:

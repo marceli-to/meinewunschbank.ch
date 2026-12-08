@@ -70,7 +70,7 @@ blocks:
         id: MKfcfbZ1
         label: Ort
         value: 'KARGO68, Riverside Zuchwil, Sulzerstrasse 5, 4528 Zuchwil'
-    note: 'Die Veranstaltung ist öffentlich. Kunden der Raiffeisenbank erhalten den Anmeldelink in den nächsten Wochen per E-Mail. Nichtkunden werden sich über diese Website anmelden können.'
+    note: 'Der öffentliche Anlass richtet sich an Firmenkundinnen und Firmenkunden der Bank sowie an interessierte Unternehmerinnen und Unternehmer aus der Region. Der Anmeldelink folgt in Kürze.'
     image: seiten/sylvia-stocker.jpg
 meta_description: 'Business Dialog 2027 mit Sylvia Stocker: ein Abend zu künstlicher Intelligenz, Robotik und digitaler Transformation, am 8. April 2027 im KARGO68 in Zuchwil.'
 ---

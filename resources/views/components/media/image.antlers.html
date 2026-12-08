@@ -25,6 +25,7 @@
       sizes="{{ sizes }}"
       alt="{{ alt }}"
       class="block w-full h-auto {{ class ?? '' }}"
+      {{ if image:has_focus }}style="object-position: {{ image:focus_css }}"{{ /if }}
       loading="{{ eager ? 'eager' : 'lazy' }}">
   </picture>
   {{ if caption }}
