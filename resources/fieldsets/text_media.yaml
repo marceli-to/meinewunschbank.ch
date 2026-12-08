@@ -47,3 +47,10 @@ fields:
       display: 'Bild links'
       instructions: 'Standardmässig steht das Bild rechts.'
   - import: button
+  -
+    handle: anchor
+    field:
+      type: slug
+      display: Anker
+      instructions: 'Optional. Macht den Abschnitt per Link erreichbar, z. B. «brunch» für einen Link auf «#brunch».'
+      generate: false

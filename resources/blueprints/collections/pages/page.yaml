@@ -83,6 +83,12 @@ tabs:
                       icon: fieldtype-text
                       fields:
                         - import: editor
+                    back_button:
+                      display: 'Zurück-Button'
+                      instructions: 'Ein Button, der zur vorherigen Seite zurückführt'
+                      icon: arrow-left
+                      fields:
+                        - import: back_button
                 wishes:
                   display: Herzenswünsche
                   sets:

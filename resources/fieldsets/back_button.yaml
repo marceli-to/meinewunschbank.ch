@@ -1,0 +1,12 @@
+title: 'Zurück-Button'
+fields:
+  -
+    handle: link
+    field:
+      type: link
+      display: Ziel
+      instructions: 'Wohin der Button führt, wenn die Seite direkt aufgerufen wurde. Kommt man von einer anderen Seite dieser Website, geht er dorthin zurück.'
+      collections:
+        - pages
+      validate:
+        - required

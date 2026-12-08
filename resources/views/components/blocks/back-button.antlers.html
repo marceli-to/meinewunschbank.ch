@@ -1,0 +1,11 @@
+{{ partial:components/layout/container compact="true" spacing="py-20 md:py-28 lg:py-36" }}
+	{{# Going back keeps the form's scroll position; the link covers direct visits. #}}
+	{{ partial:components/button
+		:href="link"
+		variant="secondary"
+		on="document.referrer.startsWith(location.origin + '/') && ($event.preventDefault(), history.back())"
+		class="items-center gap-10" }}
+		{{ partial:components/icons/arrow-left-short class="w-24 h-auto" }}
+		Zurück
+	{{ /partial:components/button }}
+{{ /partial:components/layout/container }}

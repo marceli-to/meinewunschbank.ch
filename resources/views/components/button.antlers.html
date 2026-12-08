@@ -1,7 +1,7 @@
 {{#
   @param href    - When set, renders an <a>; otherwise a <button type="button">.
   @param variant - 'primary' (default, brand fill) or 'secondary' (outlined).
-  @param on      - Alpine @click expression for the <button> variant.
+  @param on      - Alpine @click expression.
   @param label   - aria-label.
   @param controls - Id of the element the <button> variant expands; adds
                    aria-controls and aria-expanded.
@@ -15,6 +15,7 @@
 {{ if href }}
   <a
     href="{{ href }}"
+    {{ if on }}@click="{{ on }}"{{ /if }}
     {{ if label }}aria-label="{{ label }}"{{ /if }}
     class="{{ button_base }} {{ button_variant }} {{ class }}">
     {{ slot }}

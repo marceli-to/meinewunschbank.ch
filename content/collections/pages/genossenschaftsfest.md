@@ -20,7 +20,35 @@ blocks:
         content:
           -
             type: text
-            text: 'Im Jubiläumsjahr laden wir Sie zu einem ganz besonderen Anlass ein. Sie haben die Wahl: Lieber ein gemütlicher Jubiläumsbrunch am Vormittag oder ein stimmungsvolles Jubiläumskonzert am Abend?'
+            text: 'Im Jubiläumsjahr laden wir Sie zu einem ganz besonderen Anlass ein. Sie haben die Wahl: Lieber ein gemütlicher '
+          -
+            type: text
+            text: Jubiläumsbrunch
+            marks:
+              -
+                type: link
+                attrs:
+                  href: '#jubilaeumsbrunch'
+                  rel: null
+                  target: null
+                  title: null
+          -
+            type: text
+            text: ' am Vormittag oder ein stimmungsvolles '
+          -
+            type: text
+            text: Jubiläumskonzert
+            marks:
+              -
+                type: link
+                attrs:
+                  href: '#jubilaeumskonzert'
+                  rel: null
+                  target: null
+                  title: null
+          -
+            type: text
+            text: ' am Abend?'
       -
         type: paragraph
         content:
@@ -58,6 +86,7 @@ blocks:
     type: text_media
     enabled: true
     title: Jubiläumsbrunch
+    anchor: jubilaeumsbrunch
     editor:
       -
         type: paragraph
@@ -84,6 +113,7 @@ blocks:
     type: text_media
     enabled: true
     title: Jubiläumskonzert
+    anchor: jubilaeumskonzert
     editor:
       -
         type: paragraph

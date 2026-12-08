@@ -221,5 +221,10 @@ blocks:
           -
             type: text
             text: 'Der Rechtsweg ist ausgeschlossen. Es gilt ausschliesslich schweizerisches Recht. Gerichtsstand ist Solothurn.'
+  -
+    id: kB7rTq2ZxW9mLp4vNcY3s
+    type: back_button
+    enabled: true
+    link: 'entry::6873a7d8-ea8b-4be3-aabf-f633e3cf6adb'
 meta_description: 'Teilnahmebedingungen für die Einreichung eines Herzenswunsches.'
 ---
