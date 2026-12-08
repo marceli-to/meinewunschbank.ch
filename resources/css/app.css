@@ -72,5 +72,5 @@ article li {
 }
 
 article a:not(.btn) {
-  @apply underline underline-offset-2 lg:underline-offset-4 decoration-1 lg:decoration-2 hover:no-underline;
+  @apply underline underline-offset-2 lg:underline-offset-4 decoration-1 hover:no-underline;
 }
