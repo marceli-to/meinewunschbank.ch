@@ -102,11 +102,11 @@ blocks:
       -
         id: AMKC4u4s
         label: Zeit
-        value: '18.00 Uhr'
+        value: '9.30 Uhr'
       -
         id: khZwsVt6
         label: Ort
-        value: 'Velodrome, Grenchen'
+        value: 'Tissot Velodrome, Grenchen'
     image: seiten/jubilaeumsbrunch.jpg
   -
     id: g1eq3PzD1NpsVWqf6nVtP
