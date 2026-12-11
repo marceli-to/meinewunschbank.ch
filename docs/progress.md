@@ -5,6 +5,13 @@ Running notes on where the site stands. Newest first; how things work lives in
 
 ## Done
 
+- **2026-12-11 — New testimonial photo.** Roland Rüetschli's photo replaced
+  with the agency's `RBW_Jubilaeum_Webseite_Testimonials_V02.jpg`, same
+  filename and size, so the content and crop are unchanged. Needs uploading to
+  staging (see below).
+- **2026-12-09 — Brunch time.** 9.30 at the Tissot Velodrome, as the agency
+  asked.
+
 - **2026-12-08 — Checked against the V2 doc, agency feedback.** The site was
   compared with `RBW_Texte_Website_V2.docx`: Sylvia Stocker links to her
   LinkedIn, the footer's legal link is the doc's single «Rechtliches,
@@ -65,8 +72,7 @@ Running notes on where the site stands. Newest first; how things work lives in
   (home teaser and page), Jubiläumsbrunch, Jubiläumskonzert.
 - **Images**: Chantierwiese visualisation (add as second image in the `images`
   block), a better Sylvia Stocker photo.
-- **Check with client**: Brunch at «18.00 Uhr» (said to be am Vormittag);
-  the «Mitglied werden» link (the doc gives no URL; we use
+- **Check with client**: the «Mitglied werden» link (the doc gives no URL; we use
   raiffeisen.ch/weissenstein/de/mitgliedschaft.html).
 - **February**: switch the wish grid lead to the «ab Februar» text and add the
   first fulfilled wishes.
@@ -88,6 +94,9 @@ Running notes on where the site stands. Newest first; how things work lives in
 
 ### Staging
 
+- Upload the new `public/assets/seiten/testimonial-roland-rueetschli.jpg`
+  (replaces the old file), then `php please glide:clear`,
+  `php artisan cache:clear` and `php please stache:refresh`.
 - Upload `public/assets/geschichte/` (with `.meta/`, which holds the alt texts; new and renamed files and new
   alt texts on 2026-11-20), e.g.
   `rsync -avz public/assets/geschichte/ <host>:www/meinewunschbank.ch/public/assets/geschichte/`,
